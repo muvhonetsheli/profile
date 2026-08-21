@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Muvhonetsheli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">M</span>
+          <span>Muvhonetsheli</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html" class="active">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container narrow">
+          <p class="eyebrow">Projects</p>
+          <h1>Hands-on ideas and systems I have explored.</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cards-grid three-col">
+            <article class="project-card">
+              <span class="tag">Web application</span>
+              <h3>NFC Student Hub</h3>
+              <p>
+                A smart NFC-enabled student platform providing instant access to academic results, notes, campus maps, appointments, cafeteria ordering, and essential student services.
+                
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Electronics</span>
+              <h3>Arduino traffic-light controller</h3>
+              <p>
+                An Arduino-based traffic-light controller project focused on logic, timing control, and embedded
+                system behavior.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Automation</span>
+              <h3>LED control systems</h3>
+              <p>
+                Practical lighting and control projects exploring output management, power control, and signal
+                logic using embedded hardware.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Embedded concept</span>
+              <h3>Smart Vaccine Monitoring System</h3>
+              <p>
+                An IoT-based monitoring system using ESP32, temperature and humidity sensors, PIR motion detection, and camera surveillance to monitor vaccine storage conditions and human presence in real time, with live sensor data integrated into a web dashboard.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Mechanical + electronics</span>
+              <h3>Electronic elevator concept</h3>
+              <p>
+                A concept design using an Arduino and a motor-driven pulley system to simulate an elevator,
+                combining electromechanical control with embedded programming.
+              </p>
+            </article>
+
+            <article class="project-card">
+              <span class="tag">Healthcare technology</span>
+              <h3>Smartwatch health-monitoring system</h3>
+              <p>
+                A proposed system integrating wearable technology, real-time monitoring, patient information,
+                QR codes, alerts, and a web platform for health tracking and communication.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Muvhonetsheli</p>
+        <p>Turning ideas into practical systems</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

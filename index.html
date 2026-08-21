@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muvhonetsheli | Engineering Portfolio</title>
+    <meta
+      name="description"
+      content="Profile website for Muvhonetsheli, a third-year engineering student focused on technology, software development, electronics, and embedded systems."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">M</span>
+          <span>Muvhonetsheli</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html" class="active">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Third-Year Engineering Student</p>
+            <h1>Building practical systems where hardware and software meet.</h1>
+            <p class="lead">
+              I am Muvhonetsheli, a technology-focused engineering student passionate about
+              software development, electronics, embedded systems, and solving real-world problems
+              through hands-on experimentation.
+            </p>
+            <div class="cta-row">
+              <a class="btn primary" href="projects.html">View Projects</a>
+              <a class="btn secondary" href="contact.html">Get in Touch</a>
+            </div>
+            <ul class="mini-stats">
+              <li><strong>3rd Year</strong><span>Engineering</span></li>
+              <li><strong>Full Stack</strong><span>Web & Database</span></li>
+              <li><strong>Embedded</strong><span>Arduino & Microcontrollers</span></li>
+            </ul>
+          </div>
+
+          <div class="profile-card">
+            <div class="image-placeholder" aria-label="Profile image placeholder">
+              <img src="profile photo.jpeg" alt="Muvhonetsheli profile photo" class="profile-photo" />
+            </div>
+            <div class="profile-card-body">
+              <h2>Muvhonetsheli</h2>
+              <p>Engineering student • Developer • Problem solver</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Overview</p>
+            <h2>Engineering with a practical mindset</h2>
+          </div>
+
+          <div class="grid two-col">
+            <article class="info-card">
+              <h3>My focus</h3>
+              <p>
+                I enjoy learning by building and experimenting with real projects, especially those
+                that combine hardware and software in useful, practical ways.
+              </p>
+            </article>
+            <article class="info-card">
+              <h3>What I enjoy</h3>
+              <p>
+                My work explores web applications, database-driven systems, microcontroller projects,
+                electronics, automation, and complete engineering systems.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt-bg">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Technical foundation</p>
+            <h2>Skills and tools</h2>
+          </div>
+          <div class="chip-list">
+            <span>Python</span>
+            <span>C</span>
+            <span>C++</span>
+            <span>Arduino</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>SQL</span>
+            <span>Flask</span>
+            <span>SQLite</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Linux</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Muvhonetsheli</p>
+        <p>Engineering student | Software & embedded systems enthusiast</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

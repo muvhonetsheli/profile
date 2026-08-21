@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Muvhonetsheli</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">M</span>
+          <span>Muvhonetsheli</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="skills.html">Skills</a>
+          <a href="contact.html" class="active">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container narrow">
+          <p class="eyebrow">Contact</p>
+          <h1>Let’s connect and build something meaningful.</h1>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-grid">
+          <div class="contact-card">
+            <h2>Contact details</h2>
+            <ul class="contact-list">
+              <li><strong>Name:</strong> Muvhonetsheli Mahafha</li>
+              <li><strong>Email address:</strong> Muvhonetsheli01@gmail.com</li>
+              <li><strong>Phone number:</strong> 067 869 7074</li>
+              
+            </ul>
+          </div>
+
+          <div class="contact-card">
+            <h2>Send a message</h2>
+            <form class="contact-form" action="#" method="post">
+              <input type="text" name="name" placeholder="Your name" aria-label="Your name" />
+              <input type="email" name="email" placeholder="Your email" aria-label="Your email" />
+              <textarea name="message" placeholder="Your message" aria-label="Your message"></textarea>
+              <button type="submit" class="btn primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Muvhonetsheli</p>
+        <p>Open to opportunities and collaboration</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
